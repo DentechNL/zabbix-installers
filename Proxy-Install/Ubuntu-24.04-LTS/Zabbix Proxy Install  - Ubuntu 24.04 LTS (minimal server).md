@@ -23,7 +23,7 @@ hostname
 ---
 #### Install:
 ```bash
-wget -q https://raw.githubusercontent.com/DentechNL/fb5cc8a1-6a1d-4427-a214-b914cc47b048/main/Proxy-Install/Ubuntu-24.04-LTS/installProxy.sh -O installProxy.sh
+wget -q https://raw.githubusercontent.com/DentechNL/zabbix-installers/main/Proxy-Install/Ubuntu-24.04-LTS/installProxy.sh -O installProxy.sh
 
 chmod +x installProxy.sh
 
